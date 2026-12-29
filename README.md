@@ -11,12 +11,10 @@
 - 🤝 Open to learning, collaboration, and open-source contributions.
 
 ### 🛠️ Skills & Technologies
-- **Languages:** Java, C++, JavaScript
-- **Frontend:** HTML, CSS, React
-- **Backend:** Node.js, Express.js
-- **Database:** MySQL
-- **Tools:** Git, GitHub, VS Code
 
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js,react,nodejs,express,mysql,git,github,vscode" />
+</p>
 ### 🌾 Featured Project
 **Krishi Mitra** – AI-powered farmer assistant with weather information, live Odisha mandi prices, and agricultural guidance.
 
